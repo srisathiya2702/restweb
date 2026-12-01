@@ -1,0 +1,120 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-image: url("Restaurant.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+}
+.background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+header {
+    background:Grey;
+    padding: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.logo {
+    color:Orange;
+    font-size: 30px;
+    font-weight: bold;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+}
+nav a:hover {
+    color:Yellow;
+}
+.TITLE {
+    margin: 65px 30px 25px;
+}
+.TITLE h1 {
+    color:skyblue;
+    font-size: 65px;
+}
+.TITLE h2 {
+    font-size: 27px;
+    margin: 12px 0;
+}
+.TITLE p {
+    font-size: 19px;
+}
+.quote-text {
+    text-align: center;
+    font-size: 23px;
+    font-style: italic;
+    margin: 30px;
+}
+.offer-text {
+    background:whitesmoke;
+    color:aqua;
+    width: 360px;
+    padding: 22px;
+    margin: 30px;
+    text-align: center;
+}
+.offer-text h2 {
+    margin-bottom: 12px;
+}
+.offer-text h3 {
+    color:pink;             
+    font-size: 38px;
+    margin: 12px;
+}
+.offer-text p {
+    line-height: 1.5;
+}
+.heading {
+    text-align: center;
+    color:gold;
+    font-size: 35px;
+    margin: 35px;
+}
+.about {
+    background:seagreen;
+    width: 700px;
+    padding: 25px;
+    margin: 25px auto;
+}
+.about h2 {
+    color:blueviolet;
+    margin-bottom: 12px;
+}
+.f {
+    background:white;
+    color:black;
+    text-align: center;
+    padding: 12px;
+    margin-top: 40px;
+}
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+    nav a {
+        margin: 7px;
+    }
+    .TITLE h1 {
+        font-size: 38px;
+    }
+    .offer-text {
+        width: auto;
+    }
+    .about {
+        margin: 20px;
+    }
+}

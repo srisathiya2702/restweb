@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background:White;
+}
+header {
+    background:Brown;
+    padding: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.logo {
+    color:Yellow;
+    font-size: 28px;
+    font-weight: bold;
+}
+nav a {
+    color:Grey;
+    margin: 12px;
+}
+nav a:hover {
+    color:Blue;
+}
+.heading {
+    text-align: center;
+    color:Red;
+    padding: 40px;
+    font-size: 40px;
+}
+.contact-box {
+    width: 80%;
+    margin: auto;
+    padding: 35px;
+    background: white;
+}
+.contact-box h2 {
+    color:Cyan;
+    margin-bottom: 10px;
+}
+.contact-box p {
+    color:Grey;
+}
+footer {
+    background:Brown;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
