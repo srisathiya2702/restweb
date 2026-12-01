@@ -29,6 +29,7 @@ Publish the website in Localhost.
 
 ## PROGRAM:
 ```
+hom.html
 <html>
     <head>
     <title>SPICY GARDEN - Home</title>
@@ -79,13 +80,13 @@ Publish the website in Localhost.
 </body>
 </html>
 
+menu.html
 <html>
 <head>
     <title>SPICY GARDEN - Menu</title>
     <link rel="stylesheet" href="menu.css">
 </head>
 <body>
-
 <header>
     <div class="logo">SPICY GARDEN</div>
     <nav>
@@ -176,6 +177,7 @@ Publish the website in Localhost.
 </body>
 </html>
 
+admin.html
 <html>
 <head>
     <title>Our SOCIETY</title>
@@ -231,6 +233,7 @@ Publish the website in Localhost.
 </body>
 </html>
 
+contact.html
 <html>
 <head>
     <title>Contact Us</title>
@@ -264,6 +267,7 @@ Publish the website in Localhost.
 </body>
 </html>
 
+home.css
 body {
     margin: 0;
     padding: 0;
@@ -385,6 +389,7 @@ nav a:hover {
     }
 }
 
+menu.css
 body {
     margin: 0;
     padding: 0;
@@ -462,6 +467,7 @@ footer {
     margin-top: 35px;
 }
 
+admin.css
 body{
     margin: 0;
     padding: 0;
@@ -542,6 +548,7 @@ footer {
     margin-top: 35px;
 }
 
+contact.css
 body {
     margin: 0;
     padding: 0;
