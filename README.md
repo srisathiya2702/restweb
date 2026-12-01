@@ -29,7 +29,7 @@ Publish the website in Localhost.
 
 ## PROGRAM:
 ```
-hom.html
+home.html
 <html>
     <head>
     <title>SPICY GARDEN - Home</title>
